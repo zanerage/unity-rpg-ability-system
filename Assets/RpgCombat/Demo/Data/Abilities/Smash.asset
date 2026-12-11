@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1a1b45d66863044486c6a4a194c3902, type: 3}
+  m_Name: Smash
+  m_EditorClassIdentifier: RpgCombat.Runtime::RpgCombat.AbilityDefinition
+  displayName: Smash
+  description: 
+  glyph: S
+  themeColor: {r: 0.95, g: 0.55, b: 0.2, a: 1}
+  cooldown: 1.8
+  manaCost: 0
+  castTime: 0.3
+  canMoveWhileCasting: 0
+  range: 3.2
+  delivery: {fileID: 11400000, guid: 95acded10e1d1944db1a79ac873784d9, type: 2}
+  targetEffects:
+  - {fileID: 11400000, guid: bec29c60ff694334faf599235b877626, type: 2}
+  selfEffects: []
+  blockedByTags:
+  - {fileID: 11400000, guid: 2b0a0217af0b4034bb7e5dc70b004cbe, type: 2}

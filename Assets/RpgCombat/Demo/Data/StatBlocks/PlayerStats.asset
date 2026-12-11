@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c3e2ccf3cd920e458751680e4dd335e, type: 3}
+  m_Name: PlayerStats
+  m_EditorClassIdentifier: RpgCombat.Runtime::RpgCombat.StatBlock
+  entries:
+  - stat: {fileID: 11400000, guid: 9d535d9ae05f1fd4a99aeba60d3848aa, type: 2}
+    value: 400
+  - stat: {fileID: 11400000, guid: 6abdefc0f0f53cc40a2af72b68fa6032, type: 2}
+    value: 200
+  - stat: {fileID: 11400000, guid: d08ccfe8a27365547aa11306d255101c, type: 2}
+    value: 2
+  - stat: {fileID: 11400000, guid: 97949bc12dd32644daa26f0196073c5b, type: 2}
+    value: 9
+  - stat: {fileID: 11400000, guid: 61280e79d0ba5cf4ebf997ae77124a82, type: 2}
+    value: 30
+  - stat: {fileID: 11400000, guid: 2c83d63f39f96cf4abb88b0395a640dd, type: 2}
+    value: 40
+  - stat: {fileID: 11400000, guid: ed43e58d28e43e94d8e5edbb1ca13a07, type: 2}
+    value: 40
+  - stat: {fileID: 11400000, guid: 1725e45bbd759ef499b1036428687f19, type: 2}
+    value: 0.2
+  - stat: {fileID: 11400000, guid: e2bae6cc06f7ef440b12375afe888065, type: 2}
+    value: 1.8
+  - stat: {fileID: 11400000, guid: 758ee54e7c35eea44bbfb9c940ed9619, type: 2}
+    value: 6.5

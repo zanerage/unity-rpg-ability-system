@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b2c70e2b990880429e51673bb5e66fb, type: 3}
+  m_Name: Poisoned
+  m_EditorClassIdentifier: RpgCombat.Runtime::RpgCombat.StatusEffectDefinition
+  displayName: Poisoned
+  color: {r: 0.55, g: 0.9, b: 0.35, a: 1}
+  isDebuff: 1
+  duration: 5
+  tickInterval: 1
+  stacking: 1
+  maxStacks: 5
+  modifiers: []
+  grantedTags: []
+  onApply: []
+  onTick:
+  - {fileID: 11400000, guid: 7b43096d80284464fb7d79e4b2ce9c8b, type: 2}
+  onExpire: []

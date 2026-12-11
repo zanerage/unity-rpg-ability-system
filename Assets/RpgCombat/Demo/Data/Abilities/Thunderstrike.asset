@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1a1b45d66863044486c6a4a194c3902, type: 3}
+  m_Name: Thunderstrike
+  m_EditorClassIdentifier: RpgCombat.Runtime::RpgCombat.AbilityDefinition
+  displayName: Thunderstrike
+  description: 
+  glyph: T
+  themeColor: {r: 1, g: 0.92, b: 0.4, a: 1}
+  cooldown: 10
+  manaCost: 40
+  castTime: 0.5
+  canMoveWhileCasting: 0
+  range: 12
+  delivery: {fileID: 11400000, guid: a6100cbe62ba9bd4ea9cdee8cce46517, type: 2}
+  targetEffects:
+  - {fileID: 11400000, guid: 8bff2962e10d29745a6c2e8b7a4f47f8, type: 2}
+  - {fileID: 11400000, guid: 0b61ada3d42e5894392b8f1c367f8154, type: 2}
+  selfEffects: []
+  blockedByTags:
+  - {fileID: 11400000, guid: 2b0a0217af0b4034bb7e5dc70b004cbe, type: 2}

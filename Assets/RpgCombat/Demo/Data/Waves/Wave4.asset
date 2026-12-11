@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27e194fd3968bec4f95aedfdb69006d4, type: 3}
+  m_Name: Wave4
+  m_EditorClassIdentifier: RpgCombat.Demo::RpgCombat.Demo.WaveDefinition
+  displayName: The Brute
+  entries:
+  - prefab: {fileID: 7085498767492271907, guid: 25f2f1f4c91d5554189beccae82c70de, type: 3}
+    count: 1
+  - prefab: {fileID: 7309122129666659114, guid: 94b129f4d08abb8479e273d549497e7b, type: 3}
+    count: 2
+  - prefab: {fileID: 4683870414243635401, guid: e0a5df3c75bf6c94b8b7ea719c833382, type: 3}
+    count: 2
+  - prefab: {fileID: 5954739551239746227, guid: 0060b92b1c8d72a4f9db3d8bc29a9972, type: 3}
+    count: 1

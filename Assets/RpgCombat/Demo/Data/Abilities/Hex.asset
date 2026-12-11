@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1a1b45d66863044486c6a4a194c3902, type: 3}
+  m_Name: Hex
+  m_EditorClassIdentifier: RpgCombat.Runtime::RpgCombat.AbilityDefinition
+  displayName: Hex
+  description: 
+  glyph: H
+  themeColor: {r: 0.72, g: 0.45, b: 0.95, a: 1}
+  cooldown: 7
+  manaCost: 20
+  castTime: 0.5
+  canMoveWhileCasting: 0
+  range: 11
+  delivery: {fileID: 11400000, guid: 473a72961801df846aba6b4af5da70b3, type: 2}
+  targetEffects:
+  - {fileID: 11400000, guid: d9ae5675f9a17754e845950002c1dc12, type: 2}
+  - {fileID: 11400000, guid: 853a96d9304efb24c9f930ee6f1feeab, type: 2}
+  selfEffects: []
+  blockedByTags:
+  - {fileID: 11400000, guid: 2b0a0217af0b4034bb7e5dc70b004cbe, type: 2}

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1a1b45d66863044486c6a4a194c3902, type: 3}
+  m_Name: Mend
+  m_EditorClassIdentifier: RpgCombat.Runtime::RpgCombat.AbilityDefinition
+  displayName: Mend
+  description: 
+  glyph: M
+  themeColor: {r: 0.44, g: 0.82, b: 0.55, a: 1}
+  cooldown: 5
+  manaCost: 25
+  castTime: 0.6
+  canMoveWhileCasting: 0
+  range: 10
+  delivery: {fileID: 11400000, guid: 84bde3d0de03b07488167e8fbe94f939, type: 2}
+  targetEffects:
+  - {fileID: 11400000, guid: 62ffdf0bf627a1c4a96a4969a5ab5351, type: 2}
+  selfEffects: []
+  blockedByTags:
+  - {fileID: 11400000, guid: 2b0a0217af0b4034bb7e5dc70b004cbe, type: 2}

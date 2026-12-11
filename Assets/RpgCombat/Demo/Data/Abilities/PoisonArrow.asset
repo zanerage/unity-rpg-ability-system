@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1a1b45d66863044486c6a4a194c3902, type: 3}
+  m_Name: PoisonArrow
+  m_EditorClassIdentifier: RpgCombat.Runtime::RpgCombat.AbilityDefinition
+  displayName: Poison Arrow
+  description: 
+  glyph: P
+  themeColor: {r: 0.55, g: 0.9, b: 0.35, a: 1}
+  cooldown: 2.2
+  manaCost: 0
+  castTime: 0.4
+  canMoveWhileCasting: 0
+  range: 16
+  delivery: {fileID: 11400000, guid: d6ddaf1444ee8f54ca2cd4a738d4747a, type: 2}
+  targetEffects:
+  - {fileID: 11400000, guid: b7c649e39e6ff6f42b3cc54e6ab1842c, type: 2}
+  - {fileID: 11400000, guid: 7b8b804863b23f04893673e7201f1289, type: 2}
+  selfEffects: []
+  blockedByTags:
+  - {fileID: 11400000, guid: 2b0a0217af0b4034bb7e5dc70b004cbe, type: 2}

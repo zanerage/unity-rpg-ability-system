@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbfe9a4f58699e746abf9b4a56af4ca9, type: 3}
+  m_Name: ArrowProjectile
+  m_EditorClassIdentifier: RpgCombat.Runtime::RpgCombat.ProjectileDelivery
+  projectilePrefab: {fileID: 2379071927140104451, guid: 9c8259e789dcc114397c32bb578d61ba, type: 3}
+  speed: 19
+  hitRadius: 0.25
+  impactRadius: 0
+  filter: 0
+  spawnHeight: 1
+  spawnForwardOffset: 0.6

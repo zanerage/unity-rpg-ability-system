@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f51829ed37e0614aa670d6cfff18d7e, type: 3}
+  m_Name: SecondWindHeal
+  m_EditorClassIdentifier: RpgCombat.Runtime::RpgCombat.HealAction
+  baseAmount: 40
+  scalingStat: {fileID: 11400000, guid: 2c83d63f39f96cf4abb88b0395a640dd, type: 2}
+  coefficient: 1

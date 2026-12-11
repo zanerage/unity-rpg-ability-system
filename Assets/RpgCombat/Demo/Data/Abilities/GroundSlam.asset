@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1a1b45d66863044486c6a4a194c3902, type: 3}
+  m_Name: GroundSlam
+  m_EditorClassIdentifier: RpgCombat.Runtime::RpgCombat.AbilityDefinition
+  displayName: Ground Slam
+  description: 
+  glyph: G
+  themeColor: {r: 1, g: 0.4, b: 0.2, a: 1}
+  cooldown: 6
+  manaCost: 0
+  castTime: 0.3
+  canMoveWhileCasting: 0
+  range: 4.2
+  delivery: {fileID: 11400000, guid: 363c957df16d30646bd75f8a692255c1, type: 2}
+  targetEffects:
+  - {fileID: 11400000, guid: 328e1277e69c30d46a08f80efb4e72aa, type: 2}
+  - {fileID: 11400000, guid: b66cda6cdf73db64fba381d20067f3d2, type: 2}
+  selfEffects: []
+  blockedByTags:
+  - {fileID: 11400000, guid: 2b0a0217af0b4034bb7e5dc70b004cbe, type: 2}

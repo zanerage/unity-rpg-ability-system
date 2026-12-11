@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b2c70e2b990880429e51673bb5e66fb, type: 3}
+  m_Name: Stunned
+  m_EditorClassIdentifier: RpgCombat.Runtime::RpgCombat.StatusEffectDefinition
+  displayName: Stunned
+  color: {r: 1, g: 0.92, b: 0.4, a: 1}
+  isDebuff: 1
+  duration: 1.6
+  tickInterval: 0
+  stacking: 0
+  maxStacks: 1
+  modifiers: []
+  grantedTags:
+  - {fileID: 11400000, guid: 2b0a0217af0b4034bb7e5dc70b004cbe, type: 2}
+  onApply: []
+  onTick: []
+  onExpire: []

@@ -1,0 +1,36 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="Hud.uss" />
+    <ui:VisualElement name="root" class="root" picking-mode="Ignore">
+        <ui:VisualElement name="world-layer" class="world-layer" picking-mode="Ignore" />
+        <ui:VisualElement class="top-bar" picking-mode="Ignore">
+            <ui:Label name="wave-label" class="wave-label" text="Get ready" picking-mode="Ignore" />
+            <ui:Label name="enemy-label" class="enemy-label" text="" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:VisualElement name="combat-log" class="combat-log" picking-mode="Ignore" />
+        <ui:VisualElement class="controls" picking-mode="Ignore">
+            <ui:Label class="controls-title" text="CONTROLS" picking-mode="Ignore" />
+            <ui:Label class="controls-line" text="WASD  move" picking-mode="Ignore" />
+            <ui:Label class="controls-line" text="Mouse  aim" picking-mode="Ignore" />
+            <ui:Label class="controls-line" text="LMB / 1-5  abilities" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:VisualElement class="bottom" picking-mode="Ignore">
+            <ui:VisualElement name="status-row" class="status-row" picking-mode="Ignore" />
+            <ui:VisualElement name="cast-bar" class="cast-bar" picking-mode="Ignore">
+                <ui:VisualElement name="cast-fill" class="cast-fill" picking-mode="Ignore" />
+                <ui:Label name="cast-label" class="cast-label" picking-mode="Ignore" />
+            </ui:VisualElement>
+            <ui:VisualElement class="vitals" picking-mode="Ignore">
+                <ui:VisualElement class="bar" picking-mode="Ignore">
+                    <ui:VisualElement name="health-fill" class="bar-fill bar-fill--health" picking-mode="Ignore" />
+                    <ui:Label name="health-label" class="bar-label" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:VisualElement class="bar" picking-mode="Ignore">
+                    <ui:VisualElement name="mana-fill" class="bar-fill bar-fill--mana" picking-mode="Ignore" />
+                    <ui:Label name="mana-label" class="bar-label" picking-mode="Ignore" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="ability-bar" class="ability-bar" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:Label name="banner" class="banner" picking-mode="Ignore" />
+    </ui:VisualElement>
+</ui:UXML>

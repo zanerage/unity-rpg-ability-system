@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c3e2ccf3cd920e458751680e4dd335e, type: 3}
+  m_Name: ShamanStats
+  m_EditorClassIdentifier: RpgCombat.Runtime::RpgCombat.StatBlock
+  entries:
+  - stat: {fileID: 11400000, guid: 9d535d9ae05f1fd4a99aeba60d3848aa, type: 2}
+    value: 90
+  - stat: {fileID: 11400000, guid: 6abdefc0f0f53cc40a2af72b68fa6032, type: 2}
+    value: 100
+  - stat: {fileID: 11400000, guid: 97949bc12dd32644daa26f0196073c5b, type: 2}
+    value: 5
+  - stat: {fileID: 11400000, guid: 2c83d63f39f96cf4abb88b0395a640dd, type: 2}
+    value: 15
+  - stat: {fileID: 11400000, guid: 758ee54e7c35eea44bbfb9c940ed9619, type: 2}
+    value: 3.6
+  - stat: {fileID: 11400000, guid: 52e116eb5cbcb1842bc0dea247be0eb2, type: 2}
+    value: -0.25

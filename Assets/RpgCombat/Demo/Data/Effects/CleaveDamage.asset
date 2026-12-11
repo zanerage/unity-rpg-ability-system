@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c842ed83e1c8c024fb9e54dca2a24a14, type: 3}
+  m_Name: CleaveDamage
+  m_EditorClassIdentifier: RpgCombat.Runtime::RpgCombat.DamageAction
+  damageType: {fileID: 11400000, guid: d56be96ca2b63944f8e5433a88eb42f4, type: 2}
+  baseDamage: 12
+  canCrit: 1
+  scalingStat: {fileID: 11400000, guid: 61280e79d0ba5cf4ebf997ae77124a82, type: 2}
+  coefficient: 1
